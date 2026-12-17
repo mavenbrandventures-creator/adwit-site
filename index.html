@@ -36,11 +36,11 @@ a{color:var(--wine)}
 section{padding:96px 0}
 
 /* NAV */
-.nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
+.nav{position:fixed;inset:0 0 auto;z-index:20;background:var(--oxblood);transition:background .3s,box-shadow .3s}
 .nav .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
 .logo{font-family:var(--serif);font-weight:600;font-size:25px;letter-spacing:.32em;text-decoration:none;color:var(--ivory)}
 .nav .btn{padding:10px 20px;min-height:40px;font-size:14px}
-.nav.solid{background:rgba(251,247,242,.96);box-shadow:0 1px 0 var(--line)}
+.nav.solid{background:var(--ivory);box-shadow:0 1px 0 var(--line)}
 .nav.solid .logo{color:var(--wine)}
 .nav.solid .btn{background:var(--wine);color:#fff}
 
@@ -212,7 +212,9 @@ footer .disc{max-width:620px;margin:22px auto 0;padding-top:18px;border-top:1px 
  .sum{grid-template-columns:1fr 1fr}
  .sum div:nth-child(3),.sum .eqt{border-left:0}
  .sum div:nth-child(n+3){border-top:1px solid var(--line)}
- .sum div:nth-child(3):before{display:none}
+ .sum div+div:before{display:none}
+ .sum div:nth-child(3):before{display:block;left:auto;right:-11px;top:0;z-index:2}
+ .sum div{overflow:visible}
  .sum .eqt{grid-column:1/-1;min-height:60px}
  .walls li{grid-template-columns:48px 1fr}
  .walls span{font-size:20px}
@@ -459,6 +461,6 @@ try{await fetch(URL,{method:"POST",mode:"no-cors",body:d});location.href="thank-
 catch(x){b.disabled=false;b.textContent="Book my free call";show("Something went wrong. Please check your connection and try again.");}
 });}
 </script>
-<!-- build 9 -->
+<!-- build 13 -->
 </body>
 </html>
