@@ -33,7 +33,7 @@ a{color:var(--wine)}
 .btn-wine{background:var(--wine);color:#fff}
 .btn-wine:hover{background:var(--wine-2)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-section{padding:96px 0}
+section{padding:80px 0}
 
 /* NAV */
 .nav{position:fixed;inset:0 0 auto;z-index:20;background:var(--oxblood);transition:background .3s,box-shadow .3s}
@@ -104,6 +104,7 @@ section{padding:96px 0}
 .card .build b{display:block;font-family:var(--serif);font-style:italic;font-size:16px;color:var(--wine);margin-bottom:2px}
 .card .build p{margin:0;font-size:14px;color:var(--body)}
 .tally{margin:44px auto 0;max-width:520px}
+.tally .count:empty{display:none}
 .tally .q{font-family:var(--serif);font-style:italic;font-weight:600;font-size:34px;color:var(--wine);margin:0}
 .tally .s{color:var(--body);margin:6px 0 0}
 .tally .count{display:inline-block;margin-top:14px;font-size:13px;color:var(--mute)}
@@ -202,9 +203,14 @@ footer .disc{max-width:620px;margin:22px auto 0;padding-top:18px;border-top:1px 
  .founder .grid,.book .grid{grid-template-columns:1fr;gap:40px}
 }
 @media (max-width:640px){
- section{padding:60px 0}
+ section{padding:44px 0}
+ .tally{margin-top:28px}
+ .founder .grid,.book .grid{gap:28px}
+ .founder .note{margin-top:16px}
+ .steps .path{margin-top:32px}
+ .fitsec .fit{margin-top:28px}
  .wrap{padding:0 20px}
- .hero{padding:104px 0 60px}
+ .hero{padding:100px 0 48px}
  .road{margin:32px auto 28px}
  .road .lab{font-size:20px}
  .road{gap:10px}
@@ -231,7 +237,7 @@ footer .disc{max-width:620px;margin:22px auto 0;padding-top:18px;border-top:1px 
  form{padding:22px 18px}
  .row2{grid-template-columns:1fr}
  .faq summary{font-size:20px}
- .ps{margin-top:48px}
+ .ps{margin-top:32px}
 }
 @media (prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
@@ -461,6 +467,6 @@ try{await fetch(URL,{method:"POST",mode:"no-cors",body:d});location.href="thank-
 catch(x){b.disabled=false;b.textContent="Book my free call";show("Something went wrong. Please check your connection and try again.");}
 });}
 </script>
-<!-- build 13 -->
+<!-- build 14 -->
 </body>
 </html>
